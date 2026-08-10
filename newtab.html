@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Ciallo～(∠・ω<)⌒☆</title>
+<!-- 新标签页页面：显示壁纸背景 + 居中搜索框 -->
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    /* 背景由 newtab.js 设置 */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+  }
+  /* 搜索框上方语音按钮 */
+  .voice-btn {
+    font-size: 50px;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(0,0,0,0);
+    border: 2px solid rgba(255,255,255,0);
+    border-radius: 30px;
+    padding: 12px 30px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    transition: background 0.2s;
+  }
+  .voice-btn:hover { background: rgba(0,0,0,0); }
+  /* 搜索框容器：居中定位 */
+  .search-box {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 720px;
+    text-align: center;
+  }
+  /* 搜索框输入样式：圆角 + 阴影 */
+  .search-box input {
+    width: 100%;
+    padding: 18px 26px;
+    font-size: 22px;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    outline: none;
+  }
+  /* 快捷访问容器 */
+  .quick-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 24px;
+  }
+  /* 快捷访问按钮 */
+  .quick-links a {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    transition: transform 0.2s, opacity 0.2s;
+    opacity: 0.85;
+  }
+  .quick-links a:hover {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  .quick-links .bili { background: #fb7299; }
+  .quick-links .luogu { background: #fff; color: #333; }
+</style>
+</head>
+<body>
+<!-- 搜索框：输入关键字回车搜索 -->
+<div class="search-box">
+  <button class="voice-btn" id="voiceBtn">欢迎回来，主人</button>
+  <input type="text" id="q" placeholder="搜吧，她们会盯着你的">
+  <!-- 快捷访问：左哔哩右洛谷 -->
+  <div class="quick-links">
+    <a class="bili" id="linkBili" href="https://www.bilibili.com" target="_blank">哔哩哔哩</a>
+    <a class="luogu" id="linkLuogu" href="https://www.luogu.com.cn" target="_blank">洛谷</a>
+  </div>
+</div>
+<!-- 语音文件占位，把 mp3 放进 images 后改 src -->
+<audio id="voice" src="images/voice.mp3"></audio>
+<script src="newtab.js"></script>
+</body>
+</html>
