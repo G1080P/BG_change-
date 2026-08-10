@@ -1,6 +1,6 @@
 // 新标签页背景脚本 - 视差效果版 + 防社死切换
 
-const BG_URL = "images/bg1.png";
+const BG_URL = "images/bg3.png";
 
 // 正常模式文本
 const NORMAL_TITLE = "Ciallo～(∠・ω<)⌒☆";
